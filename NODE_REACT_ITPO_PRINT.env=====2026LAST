@@ -1,0 +1,7 @@
+CLOUDINARY_API_KEY=743535752191889
+CLOUDINARY_API_SECRET=EoHDNbJQAH22OXg7jf8t61dPAWg
+CLOUDINARY_CLOUD_NAME=dj15ypnx8
+CLOUDINARY_ENABLED=true
+DATABASE_URL="postgres://avnadmin:AVNS_S0KeU9iaxoVIbhU-zhi@pg-37becd5b-shivjhaecomimpressions-8d8d.e.aivencloud.com:25320/defaultdb?sslmode=require"
+NODE_ENV=development
+PORT=3001
